@@ -19,7 +19,6 @@
   --space-6: 7rem;
   --font-display: "Syne", sans-serif;
   --font-body: "Manrope", sans-serif;
-  --font-price: "Space Grotesk", sans-serif;
   --ease: ease-in-out;
   --dur: 250ms;
   --header-h: 4.25rem;
@@ -592,19 +591,56 @@ main,
 }
 
 .price {
-  font-family: var(--font-price);
-  font-weight: 600;
-  font-size: 1.35rem;
-  letter-spacing: -0.03em;
-  font-variant-numeric: tabular-nums lining-nums;
-  font-feature-settings: "tnum" 1, "lnum" 1;
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.12rem 0.2rem;
+  font-family: var(--font-body);
+  color: #fff;
+  line-height: 1;
 }
 
-.price s {
+.price__int {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+
+.price__dec {
+  font-size: 0.92rem;
+  font-weight: 600;
   color: var(--muted);
-  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.price__cur {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--accent-soft);
+  margin-left: 0.08rem;
+}
+
+.price__old {
+  display: inline-flex;
+  align-items: baseline;
   margin-right: 0.35rem;
-  letter-spacing: 0;
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+  opacity: 0.75;
+}
+
+.price__old .price__int {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.price__old .price__dec,
+.price__old .price__cur {
+  font-size: 0.78rem;
+  color: inherit;
+  font-weight: 500;
 }
 
 .badge {
