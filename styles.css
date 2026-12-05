@@ -531,12 +531,13 @@ main,
 }
 
 .product__media {
-  background: #000;
+  background: transparent;
   width: 100%;
   aspect-ratio: 1 / 1;
   display: grid;
   place-items: center;
   overflow: hidden;
+  padding: 0.75rem;
 }
 
 .product__media img,
@@ -546,8 +547,9 @@ main,
   aspect-ratio: 1 / 1;
   object-fit: contain;
   object-position: center;
-  background: #000;
+  background: transparent;
   display: block;
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.35));
 }
 
 .product__body {
