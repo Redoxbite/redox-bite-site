@@ -591,15 +591,19 @@ main,
 }
 
 .price {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
 }
 
 .price s {
   color: var(--muted);
   font-weight: 500;
   margin-right: 0.35rem;
+  letter-spacing: 0;
 }
 
 .badge {
