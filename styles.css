@@ -575,7 +575,8 @@ main,
 .product__body li {
   padding: 0.25rem 0.6rem;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: none;
+  background: rgba(255, 255, 255, 0.04);
   color: var(--muted);
   font-size: 0.75rem;
 }
