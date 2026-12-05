@@ -624,7 +624,7 @@ main,
   text-transform: uppercase;
 }
 
-.product--featured {
+.product--featured .product__body {
   border-color: rgba(232, 72, 118, 0.4);
 }
 
