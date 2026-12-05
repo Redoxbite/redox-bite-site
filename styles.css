@@ -19,6 +19,7 @@
   --space-6: 7rem;
   --font-display: "Syne", sans-serif;
   --font-body: "Manrope", sans-serif;
+  --font-price: "Outfit", sans-serif;
   --ease: ease-in-out;
   --dur: 250ms;
   --header-h: 4.25rem;
@@ -587,60 +588,71 @@ main,
   justify-content: space-between;
   gap: var(--space-2);
   margin-top: auto;
-  padding-top: 0.5rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .price {
   display: inline-flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0.12rem 0.2rem;
-  font-family: var(--font-body);
+  align-items: flex-start;
+  font-family: var(--font-price);
   color: #fff;
   line-height: 1;
 }
 
 .price__int {
-  font-size: 1.55rem;
-  font-weight: 700;
-  letter-spacing: -0.045em;
-  font-variant-numeric: tabular-nums;
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
 }
 
 .price__dec {
-  font-size: 0.92rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  color: var(--muted);
+  color: rgba(246, 238, 242, 0.55);
   letter-spacing: -0.02em;
+  margin-top: 0.22em;
+  margin-left: 0.05em;
 }
 
 .price__cur {
-  font-size: 0.95rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  color: var(--accent-soft);
-  margin-left: 0.08rem;
+  color: var(--accent);
+  margin-top: auto;
+  margin-bottom: 0.18em;
+  margin-left: 0.28em;
 }
 
 .price__old {
   display: inline-flex;
-  align-items: baseline;
-  margin-right: 0.35rem;
+  align-items: flex-start;
+  margin-right: 0.55rem;
   color: var(--muted);
   text-decoration: line-through;
+  text-decoration-color: rgba(181, 160, 170, 0.7);
   text-decoration-thickness: 1px;
-  opacity: 0.75;
+  opacity: 0.7;
 }
 
 .price__old .price__int {
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 600;
+  letter-spacing: -0.04em;
 }
 
-.price__old .price__dec,
-.price__old .price__cur {
-  font-size: 0.78rem;
+.price__old .price__dec {
+  font-size: 0.62rem;
   color: inherit;
-  font-weight: 500;
+  margin-top: 0.12em;
+}
+
+.price__old .price__cur {
+  font-size: 0.65rem;
+  color: inherit;
+  margin-bottom: 0.1em;
 }
 
 .badge {
