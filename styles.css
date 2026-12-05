@@ -19,6 +19,7 @@
   --space-6: 7rem;
   --font-display: "Syne", sans-serif;
   --font-body: "Manrope", sans-serif;
+  --font-price: "Space Grotesk", sans-serif;
   --ease: ease-in-out;
   --dur: 250ms;
   --header-h: 4.25rem;
@@ -591,12 +592,12 @@ main,
 }
 
 .price {
-  font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 1.2rem;
-  letter-spacing: -0.02em;
-  font-variant-numeric: tabular-nums;
-  font-feature-settings: "tnum" 1;
+  font-family: var(--font-price);
+  font-weight: 600;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
 }
 
 .price s {
