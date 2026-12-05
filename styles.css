@@ -531,7 +531,7 @@ main,
 }
 
 .product__media {
-  background: #000 !important;
+  background: transparent;
   width: 100%;
   aspect-ratio: 1 / 1;
   display: grid;
@@ -546,7 +546,7 @@ main,
   aspect-ratio: 1 / 1;
   object-fit: contain;
   object-position: center;
-  background: #000 !important;
+  background: transparent;
   display: block;
 }
 
