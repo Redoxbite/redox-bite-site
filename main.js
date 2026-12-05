@@ -36,6 +36,7 @@
       "shop.lead":
         "YUMMI CACAO, Berry Digest, LIGHT-UP voda, magnézium, polyfenoly a ďalšie výrobky so záporným ORP.",
       "shop.buy": "Kúpiť",
+      "shop.info": "Info",
       "badge.new": "Novinka",
       "p.cacao":
         "Kakao novej generácie s pravou vanilkou, bez pridaného cukru a s merateľným záporným ORP. Do nápojov, kaší aj na pečenie. 100 g.",
@@ -180,6 +181,7 @@
       "shop.lead":
         "YUMMI CACAO, Berry Digest, LIGHT-UP water, magnesium, polyphenols and more products with negative ORP.",
       "shop.buy": "Buy",
+      "shop.info": "Info",
       "badge.new": "New",
       "p.cacao":
         "Next-gen cacao with real vanilla, no added sugar and measurable negative ORP. For drinks, porridge and baking. 100 g.",
